@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="DAL_S.Conexion">
+    <Position X="5.75" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAgAAAAAAAAAAAAIAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Servicios\Conexion.vb</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="objconexion" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="DAL_S.Comando">
+    <Position X="3.5" Y="3.5" Width="1.5" />
+    <AssociationLine Name="comando" Type="System.Data.SqlClient.SqlCommand">
+      <MemberNameLabel ManuallyPlaced="true">
+        <Position X="0.11" Y="0.081" />
+      </MemberNameLabel>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>AAAAEAAIQAAAAAAAAAAAAAAAAAQAAAAAAAAABAAAAAE=</HashCode>
+      <FileName>Servicios\Comando.vb</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="conexion" />
+      <Field Name="comando" />
+      <Field Name="DA" />
+    </ShowAsAssociation>
+    <ShowAsCollectionAssociation>
+      <Field Name="parametros" />
+    </ShowAsCollectionAssociation>
+  </Class>
+  <Class Name="System.Object" Collapsed="true">
+    <Position X="4.75" Y="2.25" Width="1.5" />
+    <TypeIdentifier />
+  </Class>
+  <Class Name="System.Data.SqlClient.SqlCommand">
+    <Position X="3.5" Y="6.25" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Methods" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier />
+    <Lollipop Orientation="Right" Position="0.383" />
+  </Class>
+  <Class Name="System.Data.SqlClient.SqlDataAdapter">
+    <Position X="0.5" Y="3.25" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Methods" Collapsed="true" />
+      <Compartment Name="Events" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier />
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="System.Data.SqlClient.SqlConnection">
+    <Position X="8.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier />
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="System.Data.SqlClient.SqlParameter" Collapsed="true">
+    <Position X="0.75" Y="7.25" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Properties" Collapsed="true" />
+      <Compartment Name="Methods" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier />
+    <Lollipop Position="0.2" />
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

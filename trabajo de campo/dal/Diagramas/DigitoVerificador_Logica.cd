@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="DAL.DigitoVerificador">
+    <Position X="4" Y="2.5" Width="2" />
+    <TypeIdentifier>
+      <HashCode>EAAAEAAAQAAAAAAAAAABAAAAAAAACACAAAAADAAAAAA=</HashCode>
+      <FileName>logica\DigitoVerificador.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DAL.FamiliaDatos">
+    <Position X="1" Y="2.5" Width="1.5" />
+    <AssociationLine Name="MiDV" Type="DAL.DigitoVerificador">
+      <MemberNameLabel ManuallyPlaced="true">
+        <Position X="0.683" Y="0.102" />
+      </MemberNameLabel>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>BEAAEAAAQAQAgAAAAAAAIAhAAAAAEAAAAAAIBgAAAAA=</HashCode>
+      <FileName>Mapeadores\FamiliaDatos.vb</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="MiDV" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="DAL.UsuarioDatos">
+    <Position X="7.5" Y="2.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>IAAABAAABAAABAAAIAgEAABEAAQMQAAEAAASAAAEABI=</HashCode>
+      <FileName>Mapeadores\UsuarioDatos.vb</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="miDigitoVerificador" />
+    </ShowAsAssociation>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

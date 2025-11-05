@@ -1,0 +1,29 @@
+C:\Users\sergio\Downloads\vbmididemo\Toub.Sound.Midi\bin\Debug\Toub.Sound.Midi.xml
+C:\Users\sergio\Downloads\vbmididemo\Toub.Sound.Midi\bin\Debug\Toub.Sound.Midi.dll
+C:\Users\sergio\Downloads\vbmididemo\Toub.Sound.Midi\bin\Debug\Toub.Sound.Midi.pdb
+C:\Users\sergio\Downloads\vbmididemo\Toub.Sound.Midi\obj\Debug\Toub.Sound.Midi.dll
+C:\Users\sergio\Downloads\vbmididemo\Toub.Sound.Midi\obj\Debug\Toub.Sound.Midi.pdb
+C:\Users\sergio\Downloads\vbmididemo\Toub.Sound.Midi\obj\Debug\Toub.Sound.Midi.csprojResolveAssemblyReference.cache
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\Toub.Sound.Midi\bin\Debug\Toub.Sound.Midi.xml
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\Toub.Sound.Midi\bin\Debug\Toub.Sound.Midi.dll
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\Toub.Sound.Midi\bin\Debug\Toub.Sound.Midi.pdb
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\Toub.Sound.Midi\obj\Debug\Toub.Sound.Midi.GMProgramSelector.resources
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\Toub.Sound.Midi\obj\Debug\Toub.Sound.Midi.csproj.GenerateResource.Cache
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\Toub.Sound.Midi\obj\Debug\Toub.Sound.Midi.dll
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\Toub.Sound.Midi\obj\Debug\Toub.Sound.Midi.pdb
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\Toub.Sound.Midi\bin\Debug\Toub.Sound.Midi.xml
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\Toub.Sound.Midi\bin\Debug\Toub.Sound.Midi.dll
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\Toub.Sound.Midi\bin\Debug\Toub.Sound.Midi.pdb
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\Toub.Sound.Midi\obj\Debug\Toub.Sound.Midi.csprojResolveAssemblyReference.cache
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\Toub.Sound.Midi\obj\Debug\Toub.Sound.Midi.GMProgramSelector.resources
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\Toub.Sound.Midi\obj\Debug\Toub.Sound.Midi.csproj.GenerateResource.Cache
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\Toub.Sound.Midi\obj\Debug\Toub.Sound.Midi.dll
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\Toub.Sound.Midi\obj\Debug\Toub.Sound.Midi.pdb
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\Toub.Sound.Midi\bin\Debug\Toub.Sound.Midi.xml
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\Toub.Sound.Midi\bin\Debug\Toub.Sound.Midi.dll
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\Toub.Sound.Midi\bin\Debug\Toub.Sound.Midi.pdb
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\Toub.Sound.Midi\obj\Debug\Toub.Sound.Midi.csprojResolveAssemblyReference.cache
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\Toub.Sound.Midi\obj\Debug\Toub.Sound.Midi.GMProgramSelector.resources
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\Toub.Sound.Midi\obj\Debug\Toub.Sound.Midi.csproj.GenerateResource.Cache
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\Toub.Sound.Midi\obj\Debug\Toub.Sound.Midi.dll
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\Toub.Sound.Midi\obj\Debug\Toub.Sound.Midi.pdb

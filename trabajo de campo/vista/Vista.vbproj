@@ -1,0 +1,572 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{B87519E7-0E15-4A21-AFEE-4C786D0E7550}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>ReproductorDeAcordes.My.MyApplication</StartupObject>
+    <RootNamespace>ReproductorDeAcordes</RootNamespace>
+    <AssemblyName>Reproductor de Acordes</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>WindowsForms</MyType>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <TargetFrameworkProfile>Client</TargetFrameworkProfile>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>C:\Reproductor de Acordes\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>33</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <PublishWizardCompleted>true</PublishWizardCompleted>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>Reproductor de Acordes.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>Reproductor de Acordes.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestCertificateThumbprint>0DE64A3CF201886DD483DB0240719EE45707A9D0</ManifestCertificateThumbprint>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestKeyFile>Vista_TemporaryKey.pfx</ManifestKeyFile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>true</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignManifests>true</SignManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>music_file3.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>My Project\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignAssembly>true</SignAssembly>
+  </PropertyGroup>
+  <PropertyGroup>
+    <AssemblyOriginatorKeyFile>Vista_TemporaryKey.pfx</AssemblyOriginatorKeyFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ApplicationEvents.vb" />
+    <Compile Include="Clases basicas\BitacoraVista.vb" />
+    <Compile Include="Clases basicas\ComboboxItems.vb" />
+    <Compile Include="Clases basicas\EscalaVista.vb" />
+    <Compile Include="Clases basicas\GestorBDVista.vb" />
+    <Compile Include="Clases basicas\GestorSeguridadVista.vb" />
+    <Compile Include="Clases basicas\PatenteVista.vb" />
+    <Compile Include="Clases basicas\FamPatComposite.vb" />
+    <Compile Include="Clases basicas\MenuVista.vb" />
+    <Compile Include="Clases basicas\FamiliaVista.vb" />
+    <Compile Include="Clases basicas\AcordeVista.vb" />
+    <Compile Include="Clases negocio\Auxiliar\Buscador.vb" />
+    <Compile Include="Clases negocio\Auxiliar\Generador.vb" />
+    <Compile Include="Clases negocio\Auxiliar\MouseHandler.vb" />
+    <Compile Include="Clases negocio\Constructor Track\ConstructorAcordesAbstracto.vb" />
+    <Compile Include="Clases negocio\Constructor Track\ConstructorAcordesAvanzado.vb" />
+    <Compile Include="Clases negocio\Constructor Track\ConstructorAcordesSimple.vb" />
+    <Compile Include="Clases negocio\Constructor Track\ConstructorAbstracto.vb" />
+    <Compile Include="Clases negocio\Constructor Track\ConstructorBajoAbstracto.vb" />
+    <Compile Include="Clases negocio\Constructor Track\ConstructorBajoAvanzado.vb" />
+    <Compile Include="Clases negocio\Constructor Track\ConstructorBajoSimple.vb" />
+    <Compile Include="Clases negocio\Constructor Track\ConstructorBateriaAbstracto.vb" />
+    <Compile Include="Clases negocio\Constructor Track\ConstructorBateriaAvanzado.vb" />
+    <Compile Include="Clases negocio\Constructor Track\ConstructorBateriaSimple.vb" />
+    <Compile Include="Clases negocio\ConstructorDeSecuencia.vb" />
+    <Compile Include="Clases negocio\Herramientas\Herramienta.vb" />
+    <Compile Include="Composite\Familias\FamPat_Contenedor.vb" />
+    <Compile Include="Composite\Familias\FamPat_Item.vb" />
+    <Compile Include="Composite\Familias\FamPat_Opcion.vb" />
+    <Compile Include="Composite\Menu\Menu_Contenedor.vb" />
+    <Compile Include="Composite\Menu\Menu_Item.vb" />
+    <Compile Include="Composite\Menu\Menu_Opcion.vb" />
+    <Compile Include="Clases negocio\CancionVista.vb" />
+    <Compile Include="Formularios\Acerca_de.Designer.vb">
+      <DependentUpon>Acerca_de.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\Acerca_de.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\Alta de Idioma.Designer.vb">
+      <DependentUpon>Alta de Idioma.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\Alta de Idioma.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\Asignar_Instrumento.Designer.vb">
+      <DependentUpon>Asignar_Instrumento.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\Asignar_Instrumento.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\Baja_de_idioma.Designer.vb">
+      <DependentUpon>Baja_de_idioma.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\Baja_de_idioma.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\Cambiar_contraseña.Designer.vb">
+      <DependentUpon>Cambiar_contraseña.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\Cambiar_contraseña.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\Deshabilitar_base_de_datos.Designer.vb">
+      <DependentUpon>Deshabilitar_base_de_datos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\Deshabilitar_base_de_datos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\Exportar_midi.Designer.vb">
+      <DependentUpon>Exportar_midi.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\Exportar_midi.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\Generar_ritmo.Designer.vb">
+      <DependentUpon>Generar_ritmo.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\Generar_ritmo.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\Habilitar_base_de_datos.Designer.vb">
+      <DependentUpon>Habilitar_base_de_datos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\Habilitar_base_de_datos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\Modificacion_de_idioma.Designer.vb">
+      <DependentUpon>Modificacion_de_idioma.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\Modificacion_de_idioma.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\Baja_de_usuario.Designer.vb">
+      <DependentUpon>Baja_de_usuario.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\Baja_de_usuario.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\Modificacion_de_usuario.Designer.vb">
+      <DependentUpon>Modificacion_de_usuario.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\Modificacion_de_usuario.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\Baja_de_familia.Designer.vb">
+      <DependentUpon>Baja_de_familia.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\Baja_de_familia.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\Modificacion_de_familia.Designer.vb">
+      <DependentUpon>Modificacion_de_familia.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\Modificacion_de_familia.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\Alta_de_familia.Designer.vb">
+      <DependentUpon>Alta_de_familia.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\Alta_de_familia.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\Cambiar_idioma.Designer.vb">
+      <DependentUpon>Cambiar_idioma.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\Cambiar_idioma.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\Editar_cancion.Designer.vb">
+      <DependentUpon>Editar_cancion.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\Editar_cancion.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\Principal.Designer.vb">
+      <DependentUpon>Principal.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\Principal.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\Error.Designer.vb">
+      <DependentUpon>Error.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\Error.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Clases basicas\UsuarioVista.vb" />
+    <Compile Include="Controles de usuario\Compas\Acorde.Designer.vb">
+      <DependentUpon>Acorde.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Controles de usuario\Compas\Acorde.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controles de usuario\Compas\Compas.Designer.vb">
+      <DependentUpon>Compas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Controles de usuario\Compas\Compas.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Formularios\Alta_de_usuario.Designer.vb">
+      <DependentUpon>Alta_de_usuario.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\Alta_de_usuario.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\Login.Designer.vb">
+      <DependentUpon>Login.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\Login.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Clases basicas\IdiomaVista.vb" />
+    <Compile Include="Clases basicas\MenuComposite.vb" />
+    <Compile Include="Formularios\Reactivacion_de_familia.Designer.vb">
+      <DependentUpon>Reactivacion_de_familia.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\Reactivacion_de_familia.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\Reactivacion_de_usuario.Designer.vb">
+      <DependentUpon>Reactivacion_de_usuario.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\Reactivacion_de_usuario.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\Realizar_respaldo.Designer.vb">
+      <DependentUpon>Realizar_respaldo.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\Realizar_respaldo.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\Realizar_restauracion.Designer.vb">
+      <DependentUpon>Realizar_restauracion.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\Realizar_restauracion.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\Reproducir.Designer.vb">
+      <DependentUpon>Reproducir.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\Reproducir.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\Restablecer_integridad.Designer.vb">
+      <DependentUpon>Restablecer_integridad.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\Restablecer_integridad.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\Salir.Designer.vb">
+      <DependentUpon>Salir.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\Salir.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\Splash.Designer.vb">
+      <DependentUpon>Splash.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\Splash.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\Ver_ayuda.Designer.vb">
+      <DependentUpon>Ver_ayuda.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\Ver_ayuda.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\Ver_bitacora.Designer.vb">
+      <DependentUpon>Ver_bitacora.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\Ver_bitacora.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="Controles de usuario\Compas\ValidadorForms.vb" />
+    <Compile Include="Clases basicas\Singleton.vb" />
+    <Compile Include="Observer\IObservador.vb" />
+    <Compile Include="Observer\IObservable.vb" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Controles de usuario\Compas\Acorde.resx">
+      <DependentUpon>Acorde.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controles de usuario\Compas\Compas.resx">
+      <DependentUpon>Compas.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\Acerca_de.resx">
+      <DependentUpon>Acerca_de.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\Alta de Idioma.resx">
+      <DependentUpon>Alta de Idioma.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\Asignar_Instrumento.resx">
+      <DependentUpon>Asignar_Instrumento.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\Baja_de_idioma.resx">
+      <DependentUpon>Baja_de_idioma.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\Cambiar_contraseña.resx">
+      <DependentUpon>Cambiar_contraseña.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\Deshabilitar_base_de_datos.resx">
+      <DependentUpon>Deshabilitar_base_de_datos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\Exportar_midi.resx">
+      <DependentUpon>Exportar_midi.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\Generar_ritmo.resx">
+      <DependentUpon>Generar_ritmo.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\Habilitar_base_de_datos.resx">
+      <DependentUpon>Habilitar_base_de_datos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\Modificacion_de_idioma.resx">
+      <DependentUpon>Modificacion_de_idioma.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\Baja_de_usuario.resx">
+      <DependentUpon>Baja_de_usuario.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\Modificacion_de_usuario.resx">
+      <DependentUpon>Modificacion_de_usuario.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\Alta_de_usuario.resx">
+      <DependentUpon>Alta_de_usuario.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\Baja_de_familia.resx">
+      <DependentUpon>Baja_de_familia.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\Modificacion_de_familia.resx">
+      <DependentUpon>Modificacion_de_familia.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\Alta_de_familia.resx">
+      <DependentUpon>Alta_de_familia.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\Cambiar_idioma.resx">
+      <DependentUpon>Cambiar_idioma.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\Editar_cancion.resx">
+      <DependentUpon>Editar_cancion.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\Principal.resx">
+      <DependentUpon>Principal.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\Error.resx">
+      <DependentUpon>Error.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\Login.resx">
+      <DependentUpon>Login.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\Reactivacion_de_familia.resx">
+      <DependentUpon>Reactivacion_de_familia.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\Reactivacion_de_usuario.resx">
+      <DependentUpon>Reactivacion_de_usuario.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\Realizar_respaldo.resx">
+      <DependentUpon>Realizar_respaldo.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\Realizar_restauracion.resx">
+      <DependentUpon>Realizar_restauracion.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\Reproducir.resx">
+      <DependentUpon>Reproducir.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\Restablecer_integridad.resx">
+      <DependentUpon>Restablecer_integridad.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\Salir.resx">
+      <DependentUpon>Salir.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\Splash.resx">
+      <DependentUpon>Splash.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\Ver_ayuda.resx">
+      <DependentUpon>Ver_ayuda.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\Ver_bitacora.resx">
+      <DependentUpon>Ver_bitacora.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="Diagramas\Acorde_Vista.cd" />
+    <None Include="Diagramas\Alta_usu_Vista.cd" />
+    <None Include="Diagramas\Cancion_Vista.cd" />
+    <None Include="Diagramas\Login_Vista.cd" />
+    <None Include="Diagramas\Formularios_Vista.cd" />
+    <None Include="Diagramas\Familia_Vista.cd" />
+    <None Include="Diagramas\Menu_Composite.cd" />
+    <None Include="Diagramas\Compas.cd" />
+    <None Include="Diagramas\Bitacora_Vista.cd" />
+    <None Include="Diagramas\Idioma_Vista.cd" />
+    <None Include="Diagramas\Usuario_Vista.cd" />
+    <None Include="My Project\app.manifest" />
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="Vista_TemporaryKey.pfx" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BLLD\BLLD.vbproj">
+      <Project>{0EFF975F-12A5-48C7-98E7-A6EDBB55F3CC}</Project>
+      <Name>BLLD</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\BLLS\BLLS.vbproj">
+      <Project>{EB88EE8F-389F-47CA-A89E-2DC9E8999275}</Project>
+      <Name>BLLS</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Toub.Sound.Midi\Toub.Sound.Midi.csproj">
+      <Project>{40753431-42f5-46cd-8f79-22ae7fcadff9}</Project>
+      <Name>Toub.Sound.Midi</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.0,Profile=Client">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4 Client Profile %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.4.5">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 4.5</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="music_file.ico" />
+    <Content Include="music_file3.ico" />
+    <None Include="Resources\view-01-128.png" />
+    <None Include="Resources\Magnet.png" />
+    <None Include="Resources\plain_icon.png" />
+    <None Include="Resources\erase.png" />
+    <None Include="Resources\pencil-by-barretr.png" />
+    <None Include="Resources\pen.png" />
+    <None Include="Resources\Mute.png" />
+    <None Include="Resources\guitarra piano.jpg" />
+    <None Include="Resources\bajofender b.jpg" />
+    <None Include="Resources\bajofenderb.jpg" />
+    <None Include="Resources\hihatcerrado.jpg" />
+    <None Include="Resources\snare.jpg" />
+    <None Include="Resources\hihat.jpg" />
+    <None Include="Resources\bassdrum 2.jpg" />
+    <None Include="Resources\SplashScreen.png" />
+    <None Include="Resources\bob marley.jpg" />
+    <None Include="Resources\Clave de Fa.jpg" />
+    <None Include="Resources\Clave de sol.jpg" />
+    <None Include="Resources\Fondo textura.jpg" />
+    <None Include="Resources\old_music_score_background-wallpaper-1280x960.jpg" />
+    <None Include="Resources\Daft punk abstract.jpg" />
+    <None Include="Resources\Daft punk 2.jpg" />
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

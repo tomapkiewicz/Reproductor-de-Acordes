@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="Vista.Alta_de_usuario">
+    <Position X="5.5" Y="7.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AQEAAAgDEKAoBACAAADAiAAiBQIAcAVYBQAAAAQAAAA=</HashCode>
+      <FileName>Formularios\Alta_de_usuario.vb</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="miValidador" />
+      <Field Name="miUsuarioVista" />
+      <Field Name="miidiomavista" />
+      <Field Name="MiFamilia" />
+    </ShowAsAssociation>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="Vista.ValidadorForms">
+    <Position X="8.25" Y="7.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AQAAAAAAAAAAAAAAACAAAAABAAABAAAAAAAIAEAABAA=</HashCode>
+      <FileName>Controles de usuario\Compas\ValidadorForms.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Vista.UsuarioVista">
+    <Position X="2.5" Y="10.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAIAAAAAEAAAAACAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Clases\UsuarioVista.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Vista.IdiomaVista">
+    <Position X="8.25" Y="11.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>CBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Clases\IdiomaVista.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Vista.FamiliaVista">
+    <Position X="2.5" Y="7.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAACAAAAAAAABAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Clases\FamiliaVista.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

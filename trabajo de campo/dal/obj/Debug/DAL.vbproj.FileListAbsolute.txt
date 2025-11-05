@@ -1,0 +1,122 @@
+C:\Users\sergio\Documents\Visual Studio 2010\Projects\TP_Campo\DAL\bin\Debug\DAL.dll
+C:\Users\sergio\Documents\Visual Studio 2010\Projects\TP_Campo\DAL\bin\Debug\DAL.pdb
+C:\Users\sergio\Documents\Visual Studio 2010\Projects\TP_Campo\DAL\bin\Debug\DAL.xml
+C:\Users\sergio\Documents\Visual Studio 2010\Projects\TP_Campo\DAL\bin\Debug\BLLS.dll
+C:\Users\sergio\Documents\Visual Studio 2010\Projects\TP_Campo\DAL\bin\Debug\DAL_S.dll
+C:\Users\sergio\Documents\Visual Studio 2010\Projects\TP_Campo\DAL\bin\Debug\BLLS.pdb
+C:\Users\sergio\Documents\Visual Studio 2010\Projects\TP_Campo\DAL\bin\Debug\BLLS.xml
+C:\Users\sergio\Documents\Visual Studio 2010\Projects\TP_Campo\DAL\bin\Debug\DAL_S.pdb
+C:\Users\sergio\Documents\Visual Studio 2010\Projects\TP_Campo\DAL\bin\Debug\DAL_S.xml
+C:\Users\sergio\Documents\Visual Studio 2010\Projects\TP_Campo\DAL\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\sergio\Documents\Visual Studio 2010\Projects\TP_Campo\DAL\obj\Debug\DAL.Resources.resources
+C:\Users\sergio\Documents\Visual Studio 2010\Projects\TP_Campo\DAL\obj\Debug\GenerateResource.read.1.tlog
+C:\Users\sergio\Documents\Visual Studio 2010\Projects\TP_Campo\DAL\obj\Debug\GenerateResource.write.1.tlog
+C:\Users\sergio\Documents\Visual Studio 2010\Projects\TP_Campo\DAL\obj\Debug\DAL.dll
+C:\Users\sergio\Documents\Visual Studio 2010\Projects\TP_Campo\DAL\obj\Debug\DAL.xml
+C:\Users\sergio\Documents\Visual Studio 2010\Projects\TP_Campo\DAL\obj\Debug\DAL.pdb
+C:\Users\sposaro\Dropbox\Compartida Maxi\Tp campo\Trabajo de Campo\DAL\bin\Debug\DAL.dll
+C:\Users\sposaro\Dropbox\Compartida Maxi\Tp campo\Trabajo de Campo\DAL\bin\Debug\DAL.pdb
+C:\Users\sposaro\Dropbox\Compartida Maxi\Tp campo\Trabajo de Campo\DAL\bin\Debug\DAL.xml
+C:\Users\sposaro\Dropbox\Compartida Maxi\Tp campo\Trabajo de Campo\DAL\bin\Debug\BLLS.dll
+C:\Users\sposaro\Dropbox\Compartida Maxi\Tp campo\Trabajo de Campo\DAL\bin\Debug\DAL_S.dll
+C:\Users\sposaro\Dropbox\Compartida Maxi\Tp campo\Trabajo de Campo\DAL\bin\Debug\BLLS.pdb
+C:\Users\sposaro\Dropbox\Compartida Maxi\Tp campo\Trabajo de Campo\DAL\bin\Debug\BLLS.xml
+C:\Users\sposaro\Dropbox\Compartida Maxi\Tp campo\Trabajo de Campo\DAL\bin\Debug\DAL_S.pdb
+C:\Users\sposaro\Dropbox\Compartida Maxi\Tp campo\Trabajo de Campo\DAL\bin\Debug\DAL_S.xml
+C:\Users\sposaro\Dropbox\Compartida Maxi\Tp campo\Trabajo de Campo\DAL\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\sposaro\Dropbox\Compartida Maxi\Tp campo\Trabajo de Campo\DAL\obj\Debug\DAL.Resources.resources
+C:\Users\sposaro\Dropbox\Compartida Maxi\Tp campo\Trabajo de Campo\DAL\obj\Debug\GenerateResource.read.1.tlog
+C:\Users\sposaro\Dropbox\Compartida Maxi\Tp campo\Trabajo de Campo\DAL\obj\Debug\GenerateResource.write.1.tlog
+C:\Users\sposaro\Dropbox\Compartida Maxi\Tp campo\Trabajo de Campo\DAL\obj\Debug\DAL.dll
+C:\Users\sposaro\Dropbox\Compartida Maxi\Tp campo\Trabajo de Campo\DAL\obj\Debug\DAL.xml
+C:\Users\sposaro\Dropbox\Compartida Maxi\Tp campo\Trabajo de Campo\DAL\obj\Debug\DAL.pdb
+C:\Users\Navegador\Downloads\Tp campo\trabajo de campo\dal\bin\Debug\DAL.dll
+C:\Users\Navegador\Downloads\Tp campo\trabajo de campo\dal\bin\Debug\DAL.pdb
+C:\Users\Navegador\Downloads\Tp campo\trabajo de campo\dal\bin\Debug\DAL.xml
+C:\Users\Navegador\Downloads\Tp campo\trabajo de campo\dal\bin\Debug\BLLS.dll
+C:\Users\Navegador\Downloads\Tp campo\trabajo de campo\dal\bin\Debug\DAL_S.dll
+C:\Users\Navegador\Downloads\Tp campo\trabajo de campo\dal\bin\Debug\BLLS.pdb
+C:\Users\Navegador\Downloads\Tp campo\trabajo de campo\dal\bin\Debug\BLLS.xml
+C:\Users\Navegador\Downloads\Tp campo\trabajo de campo\dal\bin\Debug\DAL_S.pdb
+C:\Users\Navegador\Downloads\Tp campo\trabajo de campo\dal\bin\Debug\DAL_S.xml
+C:\Users\Navegador\Downloads\Tp campo\trabajo de campo\dal\obj\Debug\DAL.vbprojResolveAssemblyReference.cache
+C:\Users\Navegador\Downloads\Tp campo\trabajo de campo\dal\obj\Debug\DAL.Resources.resources
+C:\Users\Navegador\Downloads\Tp campo\trabajo de campo\dal\obj\Debug\DAL.vbproj.GenerateResource.Cache
+C:\Users\Navegador\Downloads\Tp campo\trabajo de campo\dal\obj\Debug\DAL.dll
+C:\Users\Navegador\Downloads\Tp campo\trabajo de campo\dal\obj\Debug\DAL.xml
+C:\Users\Navegador\Downloads\Tp campo\trabajo de campo\dal\obj\Debug\DAL.pdb
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\DAL\bin\Debug\DAL.dll
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\DAL\bin\Debug\DAL.pdb
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\DAL\bin\Debug\DAL.xml
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\DAL\bin\Debug\BLLS.dll
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\DAL\bin\Debug\DAL_S.dll
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\DAL\bin\Debug\BLLS.pdb
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\DAL\bin\Debug\BLLS.xml
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\DAL\bin\Debug\DAL_S.pdb
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\DAL\bin\Debug\DAL_S.xml
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\DAL\obj\Debug\DAL.vbprojResolveAssemblyReference.cache
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\DAL\obj\Debug\DAL.Resources.resources
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\DAL\obj\Debug\DAL.vbproj.GenerateResource.Cache
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\DAL\obj\Debug\DAL.dll
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\DAL\obj\Debug\DAL.xml
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\DAL\obj\Debug\DAL.pdb
+C:\Users\sergio\Dropbox\Tp campo\trabajo de campo\dal\bin\Debug\DAL.dll
+C:\Users\sergio\Dropbox\Tp campo\trabajo de campo\dal\bin\Debug\DAL.pdb
+C:\Users\sergio\Dropbox\Tp campo\trabajo de campo\dal\bin\Debug\DAL.xml
+C:\Users\sergio\Dropbox\Tp campo\trabajo de campo\dal\bin\Debug\BLLS.dll
+C:\Users\sergio\Dropbox\Tp campo\trabajo de campo\dal\bin\Debug\DAL_S.dll
+C:\Users\sergio\Dropbox\Tp campo\trabajo de campo\dal\bin\Debug\BLLS.pdb
+C:\Users\sergio\Dropbox\Tp campo\trabajo de campo\dal\bin\Debug\BLLS.xml
+C:\Users\sergio\Dropbox\Tp campo\trabajo de campo\dal\bin\Debug\DAL_S.pdb
+C:\Users\sergio\Dropbox\Tp campo\trabajo de campo\dal\bin\Debug\DAL_S.xml
+C:\Users\sergio\Dropbox\Tp campo\trabajo de campo\dal\obj\Debug\DAL.vbprojResolveAssemblyReference.cache
+C:\Users\sergio\Dropbox\Tp campo\trabajo de campo\dal\obj\Debug\DAL.Resources.resources
+C:\Users\sergio\Dropbox\Tp campo\trabajo de campo\dal\obj\Debug\DAL.vbproj.GenerateResource.Cache
+C:\Users\sergio\Dropbox\Tp campo\trabajo de campo\dal\obj\Debug\DAL.dll
+C:\Users\sergio\Dropbox\Tp campo\trabajo de campo\dal\obj\Debug\DAL.xml
+C:\Users\sergio\Dropbox\Tp campo\trabajo de campo\dal\obj\Debug\DAL.pdb
+C:\Users\Tomiapi\Dropbox\Tp campo\trabajo de campo\DAL\bin\Debug\DAL.dll
+C:\Users\Tomiapi\Dropbox\Tp campo\trabajo de campo\DAL\bin\Debug\DAL.pdb
+C:\Users\Tomiapi\Dropbox\Tp campo\trabajo de campo\DAL\bin\Debug\DAL.xml
+C:\Users\Tomiapi\Dropbox\Tp campo\trabajo de campo\DAL\bin\Debug\BLLS.dll
+C:\Users\Tomiapi\Dropbox\Tp campo\trabajo de campo\DAL\bin\Debug\DAL_S.dll
+C:\Users\Tomiapi\Dropbox\Tp campo\trabajo de campo\DAL\bin\Debug\BLLS.pdb
+C:\Users\Tomiapi\Dropbox\Tp campo\trabajo de campo\DAL\bin\Debug\BLLS.xml
+C:\Users\Tomiapi\Dropbox\Tp campo\trabajo de campo\DAL\bin\Debug\DAL_S.pdb
+C:\Users\Tomiapi\Dropbox\Tp campo\trabajo de campo\DAL\bin\Debug\DAL_S.xml
+C:\Users\Tomiapi\Dropbox\Tp campo\trabajo de campo\DAL\obj\Debug\DAL.vbprojResolveAssemblyReference.cache
+C:\Users\Tomiapi\Dropbox\Tp campo\trabajo de campo\DAL\obj\Debug\DAL.Resources.resources
+C:\Users\Tomiapi\Dropbox\Tp campo\trabajo de campo\DAL\obj\Debug\DAL.vbproj.GenerateResource.Cache
+C:\Users\Tomiapi\Dropbox\Tp campo\trabajo de campo\DAL\obj\Debug\DAL.dll
+C:\Users\Tomiapi\Dropbox\Tp campo\trabajo de campo\DAL\obj\Debug\DAL.xml
+C:\Users\Tomiapi\Dropbox\Tp campo\trabajo de campo\DAL\obj\Debug\DAL.pdb
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\DAL\bin\Debug\DAL.dll
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\DAL\bin\Debug\DAL.pdb
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\DAL\bin\Debug\DAL.xml
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\DAL\bin\Debug\BLLS.dll
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\DAL\bin\Debug\DAL_S.dll
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\DAL\bin\Debug\BLLS.pdb
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\DAL\bin\Debug\BLLS.xml
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\DAL\bin\Debug\DAL_S.pdb
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\DAL\bin\Debug\DAL_S.xml
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\DAL\obj\Debug\DAL.vbprojResolveAssemblyReference.cache
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\DAL\obj\Debug\DAL.Resources.resources
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\DAL\obj\Debug\DAL.vbproj.GenerateResource.Cache
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\DAL\obj\Debug\DAL.dll
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\DAL\obj\Debug\DAL.xml
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\DAL\obj\Debug\DAL.pdb
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\DAL\bin\Debug\DAL.dll
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\DAL\bin\Debug\DAL.pdb
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\DAL\bin\Debug\DAL.xml
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\DAL\bin\Debug\BLLS.dll
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\DAL\bin\Debug\DAL_S.dll
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\DAL\bin\Debug\BLLS.pdb
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\DAL\bin\Debug\BLLS.xml
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\DAL\bin\Debug\DAL_S.pdb
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\DAL\bin\Debug\DAL_S.xml
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\DAL\obj\Debug\DAL.vbprojResolveAssemblyReference.cache
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\DAL\obj\Debug\DAL.Resources.resources
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\DAL\obj\Debug\DAL.vbproj.GenerateResource.Cache
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\DAL\obj\Debug\DAL.dll
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\DAL\obj\Debug\DAL.xml
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\DAL\obj\Debug\DAL.pdb

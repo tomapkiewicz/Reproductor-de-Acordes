@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="DAL.Encriptador">
+    <Position X="3.75" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAEAAABAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAAA=</HashCode>
+      <FileName>logica\Encriptador.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DAL.UsuarioDatos">
+    <Position X="6.75" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>IAAABAAABAAABAAAIAgEAABEAAQMQAAEAAASAAAEABI=</HashCode>
+      <FileName>Mapeadores\UsuarioDatos.vb</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="MiEncriptador" />
+    </ShowAsAssociation>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="DAL.FamiliaDatos">
+    <Position X="0.75" Y="1.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BEAAEAAAQAAAgAAAAAAAIAhAAAAAEAAAAAAIBgAAAAA=</HashCode>
+      <FileName>Mapeadores\FamiliaDatos.vb</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="miencriptador" />
+    </ShowAsAssociation>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

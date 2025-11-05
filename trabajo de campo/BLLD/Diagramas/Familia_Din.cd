@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="System.Object" Collapsed="true">
+    <Position X="6.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier />
+  </Class>
+  <Class Name="BLLD.Familia_D">
+    <Position X="9.5" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAgAAAAAAAIAAAAAAAEAAIAAAAAAAAAAA=</HashCode>
+      <FileName>Negocios\Familia_D.vb</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="FamiliaDat" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="DAL.FamiliaDatos">
+    <Position X="6.75" Y="2" Width="1.5" />
+    <TypeIdentifier />
+    <ShowAsAssociation>
+      <Field Name="Familia_S" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="BLLS.Familia_S">
+    <Position X="4.25" Y="2" Width="1.5" />
+    <TypeIdentifier />
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

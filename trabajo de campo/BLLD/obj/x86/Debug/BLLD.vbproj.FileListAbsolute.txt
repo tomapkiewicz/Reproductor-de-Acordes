@@ -1,0 +1,160 @@
+C:\Users\sergio\documents\visual studio 2010\Projects\Trabajo de Campo\BLLD\bin\Debug\BLLD.exe
+C:\Users\sergio\documents\visual studio 2010\Projects\Trabajo de Campo\BLLD\bin\Debug\BLLD.pdb
+C:\Users\sergio\documents\visual studio 2010\Projects\Trabajo de Campo\BLLD\bin\Debug\BLLD.xml
+C:\Users\sergio\documents\visual studio 2010\Projects\Trabajo de Campo\BLLD\bin\Debug\BLLS.dll
+C:\Users\sergio\documents\visual studio 2010\Projects\Trabajo de Campo\BLLD\bin\Debug\DAL.dll
+C:\Users\sergio\documents\visual studio 2010\Projects\Trabajo de Campo\BLLD\bin\Debug\DAL_S.dll
+C:\Users\sergio\documents\visual studio 2010\Projects\Trabajo de Campo\BLLD\bin\Debug\DAL.pdb
+C:\Users\sergio\documents\visual studio 2010\Projects\Trabajo de Campo\BLLD\bin\Debug\DAL.xml
+C:\Users\sergio\documents\visual studio 2010\Projects\Trabajo de Campo\BLLD\bin\Debug\BLLS.pdb
+C:\Users\sergio\documents\visual studio 2010\Projects\Trabajo de Campo\BLLD\bin\Debug\BLLS.xml
+C:\Users\sergio\documents\visual studio 2010\Projects\Trabajo de Campo\BLLD\bin\Debug\DAL_S.pdb
+C:\Users\sergio\documents\visual studio 2010\Projects\Trabajo de Campo\BLLD\bin\Debug\DAL_S.xml
+C:\Users\sergio\documents\visual studio 2010\Projects\Trabajo de Campo\BLLD\obj\x86\Debug\ResolveAssemblyReference.cache
+C:\Users\sergio\documents\visual studio 2010\Projects\Trabajo de Campo\BLLD\obj\x86\Debug\BLLD.Resources.resources
+C:\Users\sergio\documents\visual studio 2010\Projects\Trabajo de Campo\BLLD\obj\x86\Debug\GenerateResource.read.1.tlog
+C:\Users\sergio\documents\visual studio 2010\Projects\Trabajo de Campo\BLLD\obj\x86\Debug\GenerateResource.write.1.tlog
+C:\Users\sergio\documents\visual studio 2010\Projects\Trabajo de Campo\BLLD\obj\x86\Debug\BLLD.exe
+C:\Users\sergio\documents\visual studio 2010\Projects\Trabajo de Campo\BLLD\obj\x86\Debug\BLLD.xml
+C:\Users\sergio\documents\visual studio 2010\Projects\Trabajo de Campo\BLLD\obj\x86\Debug\BLLD.pdb
+C:\Users\sposaro\Dropbox\Compartida Maxi\Tp campo\Trabajo de Campo\BLLD\bin\Debug\BLLD.exe
+C:\Users\sposaro\Dropbox\Compartida Maxi\Tp campo\Trabajo de Campo\BLLD\bin\Debug\BLLD.pdb
+C:\Users\sposaro\Dropbox\Compartida Maxi\Tp campo\Trabajo de Campo\BLLD\bin\Debug\BLLD.xml
+C:\Users\sposaro\Dropbox\Compartida Maxi\Tp campo\Trabajo de Campo\BLLD\bin\Debug\BLLS.dll
+C:\Users\sposaro\Dropbox\Compartida Maxi\Tp campo\Trabajo de Campo\BLLD\bin\Debug\DAL.dll
+C:\Users\sposaro\Dropbox\Compartida Maxi\Tp campo\Trabajo de Campo\BLLD\bin\Debug\DAL_S.dll
+C:\Users\sposaro\Dropbox\Compartida Maxi\Tp campo\Trabajo de Campo\BLLD\bin\Debug\BLLS.pdb
+C:\Users\sposaro\Dropbox\Compartida Maxi\Tp campo\Trabajo de Campo\BLLD\bin\Debug\BLLS.xml
+C:\Users\sposaro\Dropbox\Compartida Maxi\Tp campo\Trabajo de Campo\BLLD\bin\Debug\DAL.pdb
+C:\Users\sposaro\Dropbox\Compartida Maxi\Tp campo\Trabajo de Campo\BLLD\bin\Debug\DAL.xml
+C:\Users\sposaro\Dropbox\Compartida Maxi\Tp campo\Trabajo de Campo\BLLD\bin\Debug\DAL_S.pdb
+C:\Users\sposaro\Dropbox\Compartida Maxi\Tp campo\Trabajo de Campo\BLLD\bin\Debug\DAL_S.xml
+C:\Users\sposaro\Dropbox\Compartida Maxi\Tp campo\Trabajo de Campo\BLLD\obj\x86\Debug\ResolveAssemblyReference.cache
+C:\Users\sposaro\Dropbox\Compartida Maxi\Tp campo\Trabajo de Campo\BLLD\obj\x86\Debug\BLLD.Resources.resources
+C:\Users\sposaro\Dropbox\Compartida Maxi\Tp campo\Trabajo de Campo\BLLD\obj\x86\Debug\GenerateResource.read.1.tlog
+C:\Users\sposaro\Dropbox\Compartida Maxi\Tp campo\Trabajo de Campo\BLLD\obj\x86\Debug\GenerateResource.write.1.tlog
+C:\Users\sposaro\Dropbox\Compartida Maxi\Tp campo\Trabajo de Campo\BLLD\obj\x86\Debug\BLLD.exe
+C:\Users\sposaro\Dropbox\Compartida Maxi\Tp campo\Trabajo de Campo\BLLD\obj\x86\Debug\BLLD.xml
+C:\Users\sposaro\Dropbox\Compartida Maxi\Tp campo\Trabajo de Campo\BLLD\obj\x86\Debug\BLLD.pdb
+C:\Users\Navegador\Downloads\Tp campo\trabajo de campo\BLLD\bin\Debug\BLLD.exe
+C:\Users\Navegador\Downloads\Tp campo\trabajo de campo\BLLD\bin\Debug\BLLD.pdb
+C:\Users\Navegador\Downloads\Tp campo\trabajo de campo\BLLD\bin\Debug\BLLD.xml
+C:\Users\Navegador\Downloads\Tp campo\trabajo de campo\BLLD\bin\Debug\BLLS.dll
+C:\Users\Navegador\Downloads\Tp campo\trabajo de campo\BLLD\bin\Debug\DAL.dll
+C:\Users\Navegador\Downloads\Tp campo\trabajo de campo\BLLD\bin\Debug\DAL_S.dll
+C:\Users\Navegador\Downloads\Tp campo\trabajo de campo\BLLD\bin\Debug\BLLS.pdb
+C:\Users\Navegador\Downloads\Tp campo\trabajo de campo\BLLD\bin\Debug\BLLS.xml
+C:\Users\Navegador\Downloads\Tp campo\trabajo de campo\BLLD\bin\Debug\DAL.pdb
+C:\Users\Navegador\Downloads\Tp campo\trabajo de campo\BLLD\bin\Debug\DAL.xml
+C:\Users\Navegador\Downloads\Tp campo\trabajo de campo\BLLD\bin\Debug\DAL_S.pdb
+C:\Users\Navegador\Downloads\Tp campo\trabajo de campo\BLLD\bin\Debug\DAL_S.xml
+C:\Users\Navegador\Downloads\Tp campo\trabajo de campo\BLLD\obj\x86\Debug\BLLD.vbprojResolveAssemblyReference.cache
+C:\Users\Navegador\Downloads\Tp campo\trabajo de campo\BLLD\obj\x86\Debug\BLLD.Resources.resources
+C:\Users\Navegador\Downloads\Tp campo\trabajo de campo\BLLD\obj\x86\Debug\BLLD.vbproj.GenerateResource.Cache
+C:\Users\Navegador\Downloads\Tp campo\trabajo de campo\BLLD\obj\x86\Debug\BLLD.exe
+C:\Users\Navegador\Downloads\Tp campo\trabajo de campo\BLLD\obj\x86\Debug\BLLD.xml
+C:\Users\Navegador\Downloads\Tp campo\trabajo de campo\BLLD\obj\x86\Debug\BLLD.pdb
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\BLLD\bin\Debug\BLLD.dll
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\BLLD\bin\Debug\BLLD.pdb
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\BLLD\bin\Debug\BLLD.xml
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\BLLD\bin\Debug\BLLS.dll
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\BLLD\bin\Debug\DAL.dll
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\BLLD\bin\Debug\Toub.Sound.Midi.dll
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\BLLD\bin\Debug\DAL_S.dll
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\BLLD\bin\Debug\BLLS.pdb
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\BLLD\bin\Debug\BLLS.xml
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\BLLD\bin\Debug\DAL.pdb
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\BLLD\bin\Debug\DAL.xml
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\BLLD\bin\Debug\Toub.Sound.Midi.pdb
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\BLLD\bin\Debug\Toub.Sound.Midi.xml
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\BLLD\bin\Debug\DAL_S.pdb
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\BLLD\bin\Debug\DAL_S.xml
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\BLLD\obj\x86\Debug\BLLD.vbprojResolveAssemblyReference.cache
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\BLLD\obj\x86\Debug\BLLD.Resources.resources
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\BLLD\obj\x86\Debug\BLLD.vbproj.GenerateResource.Cache
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\BLLD\obj\x86\Debug\BLLD.dll
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\BLLD\obj\x86\Debug\BLLD.xml
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\BLLD\obj\x86\Debug\BLLD.pdb
+C:\Users\sergio\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\BLLD.dll
+C:\Users\sergio\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\BLLD.pdb
+C:\Users\sergio\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\BLLD.xml
+C:\Users\sergio\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\BLLS.dll
+C:\Users\sergio\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\DAL.dll
+C:\Users\sergio\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\Toub.Sound.Midi.dll
+C:\Users\sergio\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\DAL_S.dll
+C:\Users\sergio\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\BLLS.pdb
+C:\Users\sergio\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\BLLS.xml
+C:\Users\sergio\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\DAL.pdb
+C:\Users\sergio\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\DAL.xml
+C:\Users\sergio\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\Toub.Sound.Midi.pdb
+C:\Users\sergio\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\Toub.Sound.Midi.xml
+C:\Users\sergio\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\DAL_S.pdb
+C:\Users\sergio\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\DAL_S.xml
+C:\Users\sergio\Dropbox\Tp campo\trabajo de campo\BLLD\obj\x86\Debug\BLLD.vbprojResolveAssemblyReference.cache
+C:\Users\sergio\Dropbox\Tp campo\trabajo de campo\BLLD\obj\x86\Debug\BLLD.Resources.resources
+C:\Users\sergio\Dropbox\Tp campo\trabajo de campo\BLLD\obj\x86\Debug\BLLD.vbproj.GenerateResource.Cache
+C:\Users\sergio\Dropbox\Tp campo\trabajo de campo\BLLD\obj\x86\Debug\BLLD.dll
+C:\Users\sergio\Dropbox\Tp campo\trabajo de campo\BLLD\obj\x86\Debug\BLLD.xml
+C:\Users\sergio\Dropbox\Tp campo\trabajo de campo\BLLD\obj\x86\Debug\BLLD.pdb
+C:\Users\Tomiapi\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\BLLD.dll
+C:\Users\Tomiapi\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\BLLD.pdb
+C:\Users\Tomiapi\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\BLLD.xml
+C:\Users\Tomiapi\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\BLLS.dll
+C:\Users\Tomiapi\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\DAL.dll
+C:\Users\Tomiapi\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\Toub.Sound.Midi.dll
+C:\Users\Tomiapi\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\DAL_S.dll
+C:\Users\Tomiapi\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\BLLS.pdb
+C:\Users\Tomiapi\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\BLLS.xml
+C:\Users\Tomiapi\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\DAL.pdb
+C:\Users\Tomiapi\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\DAL.xml
+C:\Users\Tomiapi\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\Toub.Sound.Midi.pdb
+C:\Users\Tomiapi\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\DAL_S.pdb
+C:\Users\Tomiapi\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\DAL_S.xml
+C:\Users\Tomiapi\Dropbox\Tp campo\trabajo de campo\BLLD\obj\x86\Debug\BLLD.vbprojResolveAssemblyReference.cache
+C:\Users\Tomiapi\Dropbox\Tp campo\trabajo de campo\BLLD\obj\x86\Debug\BLLD.Resources.resources
+C:\Users\Tomiapi\Dropbox\Tp campo\trabajo de campo\BLLD\obj\x86\Debug\BLLD.vbproj.GenerateResource.Cache
+C:\Users\Tomiapi\Dropbox\Tp campo\trabajo de campo\BLLD\obj\x86\Debug\BLLD.dll
+C:\Users\Tomiapi\Dropbox\Tp campo\trabajo de campo\BLLD\obj\x86\Debug\BLLD.xml
+C:\Users\Tomiapi\Dropbox\Tp campo\trabajo de campo\BLLD\obj\x86\Debug\BLLD.pdb
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\BLLD.dll
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\BLLD.pdb
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\BLLD.xml
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\BLLS.dll
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\DAL.dll
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\Toub.Sound.Midi.dll
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\DAL_S.dll
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\BLLS.pdb
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\BLLS.xml
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\DAL.pdb
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\DAL.xml
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\Toub.Sound.Midi.pdb
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\Toub.Sound.Midi.xml
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\DAL_S.pdb
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\DAL_S.xml
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\BLLD\obj\x86\Debug\BLLD.vbprojResolveAssemblyReference.cache
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\BLLD\obj\x86\Debug\BLLD.Resources.resources
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\BLLD\obj\x86\Debug\BLLD.vbproj.GenerateResource.Cache
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\BLLD\obj\x86\Debug\BLLD.dll
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\BLLD\obj\x86\Debug\BLLD.xml
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\BLLD\obj\x86\Debug\BLLD.pdb
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\BLLD.dll
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\BLLD.pdb
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\BLLD.xml
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\BLLS.dll
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\DAL.dll
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\Toub.Sound.Midi.dll
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\DAL_S.dll
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\BLLS.pdb
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\BLLS.xml
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\DAL.pdb
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\DAL.xml
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\Toub.Sound.Midi.pdb
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\Toub.Sound.Midi.xml
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\DAL_S.pdb
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\BLLD\bin\Debug\DAL_S.xml
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\BLLD\obj\x86\Debug\BLLD.vbprojResolveAssemblyReference.cache
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\BLLD\obj\x86\Debug\BLLD.Resources.resources
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\BLLD\obj\x86\Debug\BLLD.vbproj.GenerateResource.Cache
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\BLLD\obj\x86\Debug\BLLD.dll
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\BLLD\obj\x86\Debug\BLLD.xml
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\BLLD\obj\x86\Debug\BLLD.pdb

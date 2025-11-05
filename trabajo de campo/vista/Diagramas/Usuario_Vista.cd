@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Comment CommentText="          SINGLETON">
+    <Position X="4.26" Y="10.334" Height="0.291" Width="1.492" />
+  </Comment>
+  <Class Name="Vista.UsuarioVista">
+    <Position X="7.25" Y="8.75" Width="1.5" />
+    <AssociationLine Name="usuarioEstatico" Type="BLLS.Usuario_S">
+      <MemberNameLabel ManuallyPlaced="true">
+        <Position X="-1.275" Y="0.508" />
+      </MemberNameLabel>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAIAAAAAEAAAAACAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Interfaz\Clases\UsuarioVista.vb</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="usuarioEstatico" />
+      <Field Name="usuarioDinamico" />
+      <Field Name="MiusuarioActual" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="BLLD.Usuario_D">
+    <Position X="10.25" Y="8" Width="1.5" />
+    <TypeIdentifier />
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="BLLS.Usuario_S">
+    <Position X="7.25" Y="4.75" Width="1.5" />
+    <TypeIdentifier />
+  </Class>
+  <Class Name="Vista.UsuarioActual">
+    <Position X="4.25" Y="8" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAQAAAAAAIAABACABCAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Interfaz\Clases\UsuarioActual.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

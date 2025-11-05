@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="DAL.AcordeDatos">
+    <Position X="3.5" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAEAAgQkCAAABAAAAAAACAAAAAAAAAAACAAAAAAAI=</HashCode>
+      <FileName>logica\AcordeDatos.vb</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="acorde_S" />
+      <Field Name="nota_s" />
+      <Field Name="validador" />
+    </ShowAsAssociation>
+    <ShowAsCollectionAssociation>
+      <Field Name="Acordes" />
+      <Field Name="notas" />
+    </ShowAsCollectionAssociation>
+  </Class>
+  <Class Name="BLLS.Acorde_S">
+    <Position X="6.75" Y="0.75" Width="1.5" />
+    <TypeIdentifier />
+  </Class>
+  <Class Name="BLLS.Nota_S">
+    <Position X="0.75" Y="1" Width="1.5" />
+    <TypeIdentifier />
+  </Class>
+  <Class Name="DAL.ValidadorAcordes">
+    <Position X="0.75" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAEABAAABFAEAAAAQGAAAAIAAAAAABAEAAEAABAI4=</HashCode>
+      <FileName>logica\ValidadorAcordes.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

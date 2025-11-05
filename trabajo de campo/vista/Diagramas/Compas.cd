@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="Vista.Acorde">
+    <Position X="8.75" Y="7.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAEAAMAAASglAAAAAASAgAACgAgoAAAYAAQAEAAAAAw=</HashCode>
+      <FileName>Controles de usuario\Compas\Acorde.vb</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="ValidadorAcordes" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="Vista.Compas">
+    <Position X="6.5" Y="7.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAiAEAgAABQCAAAQCAAAAAAAAAAAiAAiABAI=</HashCode>
+      <FileName>Controles de usuario\Compas\Compas.vb</FileName>
+    </TypeIdentifier>
+    <ShowAsCollectionAssociation>
+      <Field Name="_AcordesTextbox" />
+    </ShowAsCollectionAssociation>
+  </Class>
+  <Class Name="Vista.ValidadorAcordes">
+    <Position X="11.75" Y="8.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAEABAAABFAEAAAAQGAAAAIAAAAAABAEAAEAABAI4=</HashCode>
+      <FileName>Controles de usuario\Compas\ValidadorAcordes.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Vista.Principal">
+    <Position X="3.5" Y="3.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>EEQkgAAgEakEAkVAAACwkABHQQRQyAQkBgskCAOCigQ=</HashCode>
+      <FileName>Interfaz\Diseño\Principal.vb</FileName>
+    </TypeIdentifier>
+    <ShowAsCollectionAssociation>
+      <Field Name="Compases" />
+    </ShowAsCollectionAssociation>
+  </Class>
+  <Class Name="System.Windows.Forms.UserControl" Collapsed="true">
+    <Position X="7.75" Y="6.25" Width="1.5" />
+    <TypeIdentifier />
+  </Class>
+  <Class Name="System.Windows.Forms.Form" Collapsed="true">
+    <Position X="3.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier />
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

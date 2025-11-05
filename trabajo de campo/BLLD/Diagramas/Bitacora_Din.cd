@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="BLLD.BItacora_D">
+    <Position X="1.75" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>EAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Negocios\BItacora_D.vb</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="mibitacora" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="DAL.Bitacora">
+    <Position X="4.5" Y="2" Width="1.5" />
+    <TypeIdentifier />
+    <ShowAsAssociation>
+      <Field Name="mibitacoraS" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="BLLS.Bitacora_S">
+    <Position X="7.25" Y="1.5" Width="1.5" />
+    <TypeIdentifier />
+  </Class>
+  <Class Name="System.Object" Collapsed="true">
+    <Position X="4.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier />
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

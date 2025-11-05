@@ -1,0 +1,73 @@
+C:\Users\sergio\documents\visual studio 2010\Projects\Trabajo de Campo\BLLS\bin\Debug\BLLS.dll
+C:\Users\sergio\documents\visual studio 2010\Projects\Trabajo de Campo\BLLS\bin\Debug\BLLS.pdb
+C:\Users\sergio\documents\visual studio 2010\Projects\Trabajo de Campo\BLLS\bin\Debug\BLLS.xml
+C:\Users\sergio\documents\visual studio 2010\Projects\Trabajo de Campo\BLLS\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\sergio\documents\visual studio 2010\Projects\Trabajo de Campo\BLLS\obj\Debug\BLLS.Resources.resources
+C:\Users\sergio\documents\visual studio 2010\Projects\Trabajo de Campo\BLLS\obj\Debug\GenerateResource.read.1.tlog
+C:\Users\sergio\documents\visual studio 2010\Projects\Trabajo de Campo\BLLS\obj\Debug\GenerateResource.write.1.tlog
+C:\Users\sergio\documents\visual studio 2010\Projects\Trabajo de Campo\BLLS\obj\Debug\BLLS.dll
+C:\Users\sergio\documents\visual studio 2010\Projects\Trabajo de Campo\BLLS\obj\Debug\BLLS.xml
+C:\Users\sergio\documents\visual studio 2010\Projects\Trabajo de Campo\BLLS\obj\Debug\BLLS.pdb
+C:\Users\sposaro\Dropbox\Compartida Maxi\Tp campo\Trabajo de Campo\BLLS\bin\Debug\BLLS.dll
+C:\Users\sposaro\Dropbox\Compartida Maxi\Tp campo\Trabajo de Campo\BLLS\bin\Debug\BLLS.pdb
+C:\Users\sposaro\Dropbox\Compartida Maxi\Tp campo\Trabajo de Campo\BLLS\bin\Debug\BLLS.xml
+C:\Users\sposaro\Dropbox\Compartida Maxi\Tp campo\Trabajo de Campo\BLLS\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\sposaro\Dropbox\Compartida Maxi\Tp campo\Trabajo de Campo\BLLS\obj\Debug\BLLS.Resources.resources
+C:\Users\sposaro\Dropbox\Compartida Maxi\Tp campo\Trabajo de Campo\BLLS\obj\Debug\GenerateResource.read.1.tlog
+C:\Users\sposaro\Dropbox\Compartida Maxi\Tp campo\Trabajo de Campo\BLLS\obj\Debug\GenerateResource.write.1.tlog
+C:\Users\sposaro\Dropbox\Compartida Maxi\Tp campo\Trabajo de Campo\BLLS\obj\Debug\BLLS.dll
+C:\Users\sposaro\Dropbox\Compartida Maxi\Tp campo\Trabajo de Campo\BLLS\obj\Debug\BLLS.xml
+C:\Users\sposaro\Dropbox\Compartida Maxi\Tp campo\Trabajo de Campo\BLLS\obj\Debug\BLLS.pdb
+C:\Users\Navegador\Downloads\Tp campo\trabajo de campo\blls\bin\Debug\BLLS.dll
+C:\Users\Navegador\Downloads\Tp campo\trabajo de campo\blls\bin\Debug\BLLS.pdb
+C:\Users\Navegador\Downloads\Tp campo\trabajo de campo\blls\bin\Debug\BLLS.xml
+C:\Users\Navegador\Downloads\Tp campo\trabajo de campo\blls\obj\Debug\BLLS.Resources.resources
+C:\Users\Navegador\Downloads\Tp campo\trabajo de campo\blls\obj\Debug\BLLS.vbproj.GenerateResource.Cache
+C:\Users\Navegador\Downloads\Tp campo\trabajo de campo\blls\obj\Debug\BLLS.dll
+C:\Users\Navegador\Downloads\Tp campo\trabajo de campo\blls\obj\Debug\BLLS.xml
+C:\Users\Navegador\Downloads\Tp campo\trabajo de campo\blls\obj\Debug\BLLS.pdb
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\BLLS\bin\Debug\BLLS.dll.config
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\BLLS\bin\Debug\BLLS.dll
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\BLLS\bin\Debug\BLLS.pdb
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\BLLS\bin\Debug\BLLS.xml
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\BLLS\obj\Debug\BLLS.Resources.resources
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\BLLS\obj\Debug\BLLS.vbproj.GenerateResource.Cache
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\BLLS\obj\Debug\BLLS.dll
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\BLLS\obj\Debug\BLLS.xml
+C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\trabajo de campo\BLLS\obj\Debug\BLLS.pdb
+C:\Users\sergio\Dropbox\Tp campo\trabajo de campo\blls\bin\Debug\BLLS.dll.config
+C:\Users\sergio\Dropbox\Tp campo\trabajo de campo\blls\bin\Debug\BLLS.dll
+C:\Users\sergio\Dropbox\Tp campo\trabajo de campo\blls\bin\Debug\BLLS.pdb
+C:\Users\sergio\Dropbox\Tp campo\trabajo de campo\blls\bin\Debug\BLLS.xml
+C:\Users\sergio\Dropbox\Tp campo\trabajo de campo\blls\obj\Debug\BLLS.Resources.resources
+C:\Users\sergio\Dropbox\Tp campo\trabajo de campo\blls\obj\Debug\BLLS.vbproj.GenerateResource.Cache
+C:\Users\sergio\Dropbox\Tp campo\trabajo de campo\blls\obj\Debug\BLLS.dll
+C:\Users\sergio\Dropbox\Tp campo\trabajo de campo\blls\obj\Debug\BLLS.xml
+C:\Users\sergio\Dropbox\Tp campo\trabajo de campo\blls\obj\Debug\BLLS.pdb
+C:\Users\Tomiapi\Dropbox\Tp campo\trabajo de campo\BLLS\bin\Debug\BLLS.dll.config
+C:\Users\Tomiapi\Dropbox\Tp campo\trabajo de campo\BLLS\bin\Debug\BLLS.dll
+C:\Users\Tomiapi\Dropbox\Tp campo\trabajo de campo\BLLS\bin\Debug\BLLS.pdb
+C:\Users\Tomiapi\Dropbox\Tp campo\trabajo de campo\BLLS\bin\Debug\BLLS.xml
+C:\Users\Tomiapi\Dropbox\Tp campo\trabajo de campo\BLLS\obj\Debug\BLLS.Resources.resources
+C:\Users\Tomiapi\Dropbox\Tp campo\trabajo de campo\BLLS\obj\Debug\BLLS.vbproj.GenerateResource.Cache
+C:\Users\Tomiapi\Dropbox\Tp campo\trabajo de campo\BLLS\obj\Debug\BLLS.dll
+C:\Users\Tomiapi\Dropbox\Tp campo\trabajo de campo\BLLS\obj\Debug\BLLS.xml
+C:\Users\Tomiapi\Dropbox\Tp campo\trabajo de campo\BLLS\obj\Debug\BLLS.pdb
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\BLLS\bin\Debug\BLLS.dll.config
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\BLLS\bin\Debug\BLLS.dll
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\BLLS\bin\Debug\BLLS.pdb
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\BLLS\bin\Debug\BLLS.xml
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\BLLS\obj\Debug\BLLS.Resources.resources
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\BLLS\obj\Debug\BLLS.vbproj.GenerateResource.Cache
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\BLLS\obj\Debug\BLLS.dll
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\BLLS\obj\Debug\BLLS.xml
+F:\Dropbox\Dropbox\Tp campo\trabajo de campo\BLLS\obj\Debug\BLLS.pdb
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\BLLS\bin\Debug\BLLS.dll.config
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\BLLS\bin\Debug\BLLS.dll
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\BLLS\bin\Debug\BLLS.pdb
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\BLLS\bin\Debug\BLLS.xml
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\BLLS\obj\Debug\BLLS.Resources.resources
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\BLLS\obj\Debug\BLLS.vbproj.GenerateResource.Cache
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\BLLS\obj\Debug\BLLS.dll
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\BLLS\obj\Debug\BLLS.xml
+C:\Users\Tom\Dropbox\Tp campo\trabajo de campo\BLLS\obj\Debug\BLLS.pdb

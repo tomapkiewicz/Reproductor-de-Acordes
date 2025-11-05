@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="ReproductorDeAcordes.AcordeVista">
+    <Position X="4.25" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAA=</HashCode>
+      <FileName>Clases negocio\AcordeVista.vb</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="acorde_D" />
+      <Field Name="acorde_S" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="BLLD.Acorde_D">
+    <Position X="7.25" Y="0.75" Width="1.5" />
+    <TypeIdentifier />
+  </Class>
+  <Class Name="BLLS.Acorde_S">
+    <Position X="1.5" Y="0.75" Width="1.5" />
+    <TypeIdentifier />
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

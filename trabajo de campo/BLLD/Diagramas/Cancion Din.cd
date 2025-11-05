@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="BLLD.Cancion_D">
+    <Position X="3.75" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAABQAAAAAAAAAAAAAAAAAAAIAAAAAgAAACAAAAA=</HashCode>
+      <FileName>Negocios\Cancion_D.vb</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="miCancion" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="DAL.CancionDatos">
+    <Position X="7" Y="1" Width="1.5" />
+    <TypeIdentifier />
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

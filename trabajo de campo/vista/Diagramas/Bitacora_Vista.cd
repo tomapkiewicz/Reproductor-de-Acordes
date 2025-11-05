@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="Vista.BitacoraVista">
+    <Position X="3.5" Y="3" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQIAAAAAAA=</HashCode>
+      <FileName>Interfaz\Clases\BitacoraVista.vb</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="Bitacora_D" />
+      <Field Name="Bitacora_S" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="BLLD.BItacora_D">
+    <Position X="6.5" Y="2.75" Width="1.5" />
+    <TypeIdentifier />
+  </Class>
+  <Class Name="BLLS.Bitacora_S">
+    <Position X="0.5" Y="2.25" Width="1.5" />
+    <TypeIdentifier />
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

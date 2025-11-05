@@ -1,0 +1,18 @@
+TÉRMINOS DE USO
+El software de Tomiapi está diseñado sólo para su uso personal. Ninguna parte de este puede ser reproducida, almacenada en sistemas de recuperacion o transmitida en cualquier forma o por cualquier medio, sea electrónico, mecánico, fotocopia, grabación, o de otra manera, sin el permiso previo del autor.
+
+HISTORIAL DE VERSIONES
+1.0.0.22: Primer publicación
+
+MANUAL DE USUARIO
+Puede encontrar el archivo "Manual de usuario.pdf" en el directorio donde se ubica el instalador  
+
+GUÍA DE INSTALACIÓN
+Puede encontrar el archivo "Guía de instalación.pdf" en el directorio donde se ubica el instalador
+
+AUTOR
+Tom apkiewicz.
+Buenos aires, Argentina.
+Sitio web: WWW.Facebook.com/Tomiapi
+Email: Tomiapi@hotmail.com
+©2014 Tomiapi

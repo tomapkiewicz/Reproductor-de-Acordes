@@ -1,0 +1,9 @@
+bin\Release\Toub.Sound.Midi.dll
+obj\Release\ResolveAssemblyReference.cache
+obj\Release\Toub.Sound.Midi.dll
+bin\Debug\Toub.Sound.Midi.dll
+bin\Debug\Toub.Sound.Midi.pdb
+obj\Debug\ResolveAssemblyReference.cache
+obj\Debug\Toub.Sound.Midi.dll
+obj\Debug\Toub.Sound.Midi.pdb
+bin\Release\Toub.Sound.Midi.xml

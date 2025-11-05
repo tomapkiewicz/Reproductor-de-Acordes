@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Comment CommentText="        SINGLETON">
+    <Position X="9.292" Y="4.521" Height="0.291" Width="1.492" />
+  </Comment>
+  <Class Name="Vista.Login">
+    <Position X="5.5" Y="1" Width="2" />
+    <AssociationLine Name="MiusuarioActual" Type="Vista.Singleton">
+      <MemberNameLabel ManuallyPlaced="true">
+        <Position X="0.256" Y="0.112" />
+      </MemberNameLabel>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>EQAAEAAAACQIQAAAAADACCACAIAAABAAAAAAAAAAAAA=</HashCode>
+      <FileName>Formularios\Login.vb</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="MiusuarioActual" />
+      <Field Name="miUsuarioVista" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="Vista.Singleton">
+    <Position X="9.25" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAQAAAAAAIAABACABCAAAAQAAAABAAAAAIAAAAAAAAA=</HashCode>
+      <FileName>Clases\Singleton.vb</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="Vista.UsuarioVista">
+    <Position X="2.5" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAIAAAAAEAAAAACAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Clases\UsuarioVista.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

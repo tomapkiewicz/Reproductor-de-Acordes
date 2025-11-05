@@ -1,0 +1,38 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="My" GeneratedClassName="MySettings" UseMySettingsClassName="true">
+  <Profiles />
+  <Settings>
+    <Setting Name="StringConexion" Type="System.String" Scope="User">
+      <Value Profile="(Default)">Integrated security=true;Initial Catalog=BSQ;Data Source=TOM\SSD</Value>
+    </Setting>
+    <Setting Name="ServerCasa" Type="System.String" Scope="User">
+      <Value Profile="(Default)">Data Source=I7-PC\SQL_MATEO;</Value>
+    </Setting>
+    <Setting Name="ServerUAI" Type="System.String" Scope="User">
+      <Value Profile="(Default)">Data Source=Server02\SQL_IX;</Value>
+    </Setting>
+    <Setting Name="ConfSeguridad" Type="System.String" Scope="User">
+      <Value Profile="(Default)">Integrated Security=True</Value>
+    </Setting>
+    <Setting Name="baseCampo" Type="System.String" Scope="User">
+      <Value Profile="(Default)">Initial Catalog=campo;</Value>
+    </Setting>
+    <Setting Name="baseMaster" Type="System.String" Scope="User">
+      <Value Profile="(Default)">Initial Catalog=master;</Value>
+    </Setting>
+    <Setting Name="QueServer" Type="System.String" Scope="User">
+      <Value Profile="(Default)">ServerCasa</Value>
+    </Setting>
+    <Setting Name="Server" Type="System.String" Scope="User">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="DBLiteConnectionString" Type="(Connection string)" Scope="Application">
+      <DesignTimeValue Profile="(Default)">&lt;?xml version="1.0" encoding="utf-16"?&gt;
+&lt;SerializableConnectionString xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema"&gt;
+  &lt;ConnectionString&gt;data source="C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\BD\DBLite.db"&lt;/ConnectionString&gt;
+  &lt;ProviderName&gt;System.Data.SQLite.EF6&lt;/ProviderName&gt;
+&lt;/SerializableConnectionString&gt;</DesignTimeValue>
+      <Value Profile="(Default)">data source="C:\Users\sergio\Dropbox\Compartida Maxi\Tp campo\BD\DBLite.db"</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>
